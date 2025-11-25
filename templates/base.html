@@ -1,0 +1,93 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Sarhad.uz{% endblock %}</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container nav-inner">
+
+        <div class="logo">SARHAD.UZ</div>
+
+        <nav>
+            <a href="#">Bosh sahifa</a>
+            <a href="#">Yangiliklar</a>
+            <a href="#">Biz haqimizda</a>
+            <a href="#">Bog'lanish</a>
+        </nav>
+
+        <a href="{% url 'login' %}" class="login-btn">Kirish</a>
+
+    </div>
+</header>
+
+{% block content %}{% endblock %}
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- Chap blok -->
+        <div class="footer-left">
+            <h2 class="footer-logo">Sarhad.uz</h2>
+
+            <p class="footer-author">
+                Biz bilan bog‘lanish <br>
+                Sardorbek Sultanov
+            </p>
+
+            <div class="footer-socials">
+                <a href="https://facebook.com" target="_blank">
+    <img src="{% static 'core/icons/fb.png' %}" alt="Telegram">
+</a>
+                <a href="https://www.instagram.com/sarhaduz24/" target="_blank">
+    <img src="{% static 'core/icons/ig.png' %}" alt="Telegram">
+</a>
+                <a href="https://t.me/sarhad_uz" target="_blank">
+    <img src="{% static 'core/icons/tg.png' %}" alt="Telegram">
+</a>
+                <a href="https://x.com" target="_blank">
+    <img src="{% static 'core/icons/yt.png' %}" alt="Telegram">
+</a>
+            </div>
+        </div>
+
+        <!-- O'rta blok -->
+        <div class="footer-middle">
+            <ul>
+                <li><strong>Xizmatlar</strong></li>
+                <li>Biz haqimizda</li>
+                <li>Bizning tariximiz</li>
+                <li>Maqsadlar</li>
+                <li>Shiorimiz</li>
+            </ul>
+
+            <ul>
+                <li><strong>Qonun</strong></li>
+                <li>Shartlar & kelishuvlar</li>
+                <li>Siyosat</li>
+                <li>Atamalar</li>
+            </ul>
+        </div>
+
+        <!-- O'ng blok -->
+        <div class="footer-right">
+            <h3>Obuna bo‘ling</h3>
+            <div class="subscribe-box">
+                <input type="email" placeholder="E-pochta">
+                <button>Yuborish</button>
+            </div>
+        </div>
+
+    </div>
+
+</footer>
+</body>
+</html>

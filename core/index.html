@@ -1,0 +1,8 @@
+<h1>So‘nggi yangiliklar</h1>
+
+{% for item in latest_news %}
+    <div>
+        <h2><a href="/news/{{ item.id }}/">{{ item.title }}</a></h2>
+        <img src="{{ item.image.url }}" width="200">
+    </div>
+{% endfor %}

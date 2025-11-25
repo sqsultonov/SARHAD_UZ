@@ -1,0 +1,9 @@
+<h1>Yangiliklar</h1>
+
+{% for item in news %}
+    <div>
+        <img src="{{ item.image.url }}" width="200">
+        <h2><a href="/news/{{ item.id }}/">{{ item.title }}</a></h2>
+        <p>{{ item.description|truncatewords:20 }}</p>
+    </div>
+{% endfor %}

@@ -1,0 +1,286 @@
+/* --- GLOBAL LAYOUT --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1450px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* NAVBAR umumiy */
+.navbar .logo {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: black;
+}
+
+.navbar {
+    width: 100%;
+    background: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.navbar nav a {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+}
+
+/* Navbar inner */
+.nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.nav-inner nav {
+    display: flex;
+    gap: 30px;
+}
+
+/* Login */
+.login-btn {
+    font-size: 16px;
+    font-weight: 600;
+    background: #2f2f2f;
+    padding: 8px 20px;
+    color: white;
+    border-radius: 4px;
+}
+
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    height: 500px;
+    background-image: url("images/hero.jpg"); /* bu joy to‘g‘ri */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* Qoplama */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(34, 34, 34, 0.45);
+    z-index: 1;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+    z-index: 2;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 46px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+/* --- YANGILIKLAR SECTION --- */
+.news-section {
+    margin-top: 80px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    text-align: center;
+    margin-top: 5px;
+    color: #555;
+}
+
+.news-cards {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.news-card {
+    width: 32%;
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.news-card h3 {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.news-card .date {
+    font-size: 14px;
+    color: #777;
+    margin: 5px 0;
+}
+
+.news-card .desc {
+    font-size: 15px;
+    color: #444;
+}
+
+/* 🌍 DUNYO YANGILIKLARI */
+.world-news-section {
+    margin-top: 80px;
+}
+
+.world-news-cards {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.world-news-card {
+    width: 32%;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.world-news-card:hover {
+    transform: translateY(-5px);
+}
+
+.world-news-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.world-news-card .text {
+    padding: 15px;
+}
+
+.world-news-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.world-news-card .desc {
+    font-size: 15px;
+    color: #555;
+}
+
+/* === FOOTER === */
+
+.site-footer {
+    background: #fff;
+    padding: 50px 0;
+    border-top: 1px solid #e5e5e5;
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+    gap: 40px;
+}
+
+/* CHAP BLOK */
+.footer-left {
+    width: 30%;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-author {
+    color: #555;
+    line-height: 1.4;
+    font-size: 14px;
+}
+
+.footer-socials img {
+    width: 22px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+
+/* O'RTA BLOK */
+.footer-middle {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-middle ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-middle li {
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.footer-middle li strong {
+    color: #000;
+    font-size: 16px;
+}
+
+
+/* O'NG BLOK */
+.footer-right h3 {
+    margin-bottom: 10px;
+}
+
+.subscribe-box {
+    display: flex;
+    gap: 10px;
+}
+
+.subscribe-box input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.subscribe-box button {
+    background: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.subscribe-box button:hover {
+    opacity: 0.9;
+}

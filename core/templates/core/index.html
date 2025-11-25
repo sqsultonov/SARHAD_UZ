@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Bosh sahifa — Sarhad.uz{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Vatan yagonadir – <br> Vatan bittadir!</h1>
+    </div>
+</section>
+
+<!-- YANGILIKLAR BO‘LIMI -->
+<section class="news-section container">
+
+    <h2 class="section-title">Yangiliklar</h2>
+    <p class="section-subtitle">Sohada olib borilayotgan islohotlar</p>
+
+    <div class="news-cards">
+
+        <!-- 1-karta -->
+        <div class="news-card">
+            <img src="{% static 'core/images/news1.jpg' %}" alt="Yangilik rasmi">
+            <h3>Chegarada Vatan timsoli</h3>
+            <p class="date">18 noyabr — “Davlat bayrogʻi qabul qilingan kun”</p>
+            <p class="desc">
+                Chegarachilar davlat ramzlari sharafini munosib himoya qilishmoqda.
+            </p>
+        </div>
+
+        <!-- 2-karta -->
+        <div class="news-card">
+            <img src="{% static 'core/images/news2.jpg' %}" alt="Yangilik rasmi">
+            <h3>Chegarachilar shohsupada</h3>
+            <p class="date">Jahon chempionatida 6 ta oltin, 2 ta kumush, 5 ta bronza!</p>
+            <p class="desc">
+                Harbiy xizmatchilar sport musobaqalarida yuqori natijalarga erishdi.
+            </p>
+        </div>
+
+        <!-- 3-karta -->
+        <div class="news-card">
+            <img src="{% static 'core/images/news3.jpg' %}" alt="Yangilik rasmi">
+            <h3>Yoshlar – Yangi Oʻzbekiston qanotlari</h3>
+            <p class="date">Olimpiada fan tanlovlari</p>
+            <p class="desc">
+                Yosh chegarachilar oʻquvchilar oʻrtasida oʻtkazilgan tanlovda gʻolib bo‘lishdi.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 🌍 DUNYO YANGILIKLARI BO‘LIMI -->
+<section class="world-news-section container">
+
+    <h2 class="section-title">Dunyo yangiliklari</h2>
+    <p class="section-subtitle">Xalqaro maydondagi so‘nggi voqealar</p>
+
+    <div class="world-news-cards">
+
+        <!-- 1-karta -->
+        <div class="world-news-card">
+            <img src="{% static 'core/images/world1.jpg' %}" alt="Dunyo yangilik">
+            <div class="text">
+                <h3>Global xavfsizlik bo‘yicha sammit boshlandi</h3>
+                <p class="desc">Yetakchi davlatlar xalqaro barqarorlik masalalarini muhokama qilmoqda.</p>
+            </div>
+        </div>
+
+        <!-- 2-karta -->
+        <div class="world-news-card">
+            <img src="{% static 'core/images/world2.jpg' %}" alt="Dunyo yangilik">
+            <div class="text">
+                <h3>Markaziy Osiyoda hamkorlik kuchaymoqda</h3>
+                <p class="desc">Mintaqaviy integratsiya jarayonlari yangi bosqichga o‘tmoqda.</p>
+            </div>
+        </div>
+
+        <!-- 3-karta -->
+        <div class="world-news-card">
+            <img src="{% static 'core/images/world3.jpg' %}" alt="Dunyo yangilik">
+            <div class="text">
+                <h3>BMT yig‘ilishida tinchlik masalalari ko‘tarildi</h3>
+                <p class="desc">Global xavfsizlik masalalarida yangi tashabbuslar ilgari surildi.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!--Qiziqarli faktlar bo'limi-->
+<section class="world-news-section container">
+
+    <h2 class="section-title">Qiziqarli faktlar</h2>
+
+    <div class="world-news-cards">
+
+        <!-- 1-karta -->
+        <div class="world-news-card">
+            <img src="{% static 'core/images/fact1.jpg' %}" alt="Dunyo yangilik">
+            <div class="text">
+                <h3>Yerda paydo bo‘lgan suvning katta qismi asteroidlar orqali kelgan bo‘lishi mumkin</h3>
+                <p class="desc">Ilmiy gipotezalarga ko‘ra, taxminan 4 milliard yil avval Yerga yomg‘irdek yog‘ilgan muzli meteoridlar sayyoramizdagi okeanlarning shakllanishida muhim rol o‘ynagan.</p>
+            </div>
+        </div>
+
+        <!-- 2-karta -->
+        <div class="world-news-card">
+            <img src="{% static 'core/images/fact2.jpg' %}" alt="Dunyo yangilik">
+            <div class="text">
+                <h3>Dunyodagi birinchi smartfon 1994-yilda chiqarilgan</h3>
+                <p class="desc">MUning nomi IBM Simon bo‘lgan va unga o‘rnatilgan funksiyalar: elektron pochta, skaner, kontaktlar, taqvim, hatto qo‘l yozuvini tanish! Bugungi smartfonlar undan 200 000 marta kuchli.</p>
+            </div>
+        </div>
+
+        <!-- 3-karta -->
+        <div class="world-news-card">
+            <img src="{% static 'core/images/fact3.webp' %}" alt="Dunyo yangilik">
+            <div class="text">
+                <h3>Yomg‘irning hidi aslida o‘simliklar chiqaradigan "suvni chaqirish" signali</h3>
+                <p class="desc">Quruq tuproqqa yomg‘ir teganda, bakteriya va o‘simliklar chiqargan geosmin va petrikor molekulalari havo bilan aralashadi-odamlar ana shu hidni juda yoqtiradi.Qiziqarli tomoni: chumolilar bu hidni uzoq masofadan sezadi va uni suv manbai deb qabul qiladi.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
